@@ -12,7 +12,7 @@ jobs:
         with:
           enable-cache: false
           # renovate: datasource=github-releases depName=astral-sh/uv
-          version: 0.13.17
+          version: 0.14.0
           # renovate: datasource=docker depName=python
           python-version: 3.14.10
       - uses: j178/prek-action@ffc18817213fd6a7359ef0c4a8f3bcbc1590bee2  # v3.1.2
